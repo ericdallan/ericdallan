@@ -1,97 +1,83 @@
 <div align="center">
 
-# Eric Dallan
+# Subagja Eric Dallan
 
-[![Visit Website](https://img.shields.io/badge/🌐%20inniakundigi.co.id-Visit%20Now-DA291C?style=for-the-badge)](https://inniakundigi.co.id)
+**Full Stack Web Developer · PT Niramas Utama Tbk (May 2026 – Present)**  
+*Enterprise Laravel Systems · Workflow Automation · Accounting/POS Engineering · Former External Auditor*
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-ericdallan.github.io-10B981?style=for-the-badge&logo=vercel&logoColor=white)](https://ericdallan.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subagja-eric-dallan-5723811b9/)
+[![Email](https://img.shields.io/badge/Email-ericsubagja66%40gmail.com-18181B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ericsubagja66@gmail.com)
 
 </div>
 
 ---
 
-### 🛠 Stack
+### About
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+- **Current Role:** Full Stack Web Developer at **PT Niramas Utama Tbk** (Contract, May 2026 – Present) — architecting internal enterprise web applications covering workflow automation, Leaflet.js logistics analytics, SAP master data governance, multi-entity SOP & DVAC audit platforms, and automated IMAP ticketing pipelines.
+- **Previous Role:** Full Stack Developer & External Auditor at **PT. Integrasindo Multi Kreasi** (Feb 2025 – May 2026) — built commercial accounting (`inni Akun Digi`) and POS (`inni POS`) software from scratch. Real-world financial auditing shapes how I engineer transactional safety and auditability.
+- **Education:** B.Sc. in Information Systems, **Telkom University** (GPA 3.56 / 4.00).
+
+---
+
+### Tech Stack
+
+![PHP](https://img.shields.io/badge/PHP_8.3-777BB4?style=flat-square&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel_12--13-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet.js-199900?style=flat-square&logo=leaflet&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
-## 🚀 My Apps — Try the Demo
+### Enterprise Systems (PT Niramas Utama — NDA-Safe Case Studies)
 
-<div align="center">
+> Internal company apps have no public URLs; full sanitized architecture flows & interactive simulators are available on my portfolio.
 
-### 📒 inni Akun Digi — Accounting App
-> Aplikasi akuntansi lengkap untuk manajemen keuangan bisnis Anda
+| Code | System | Engineering Highlights | Case Study |
+| :--- | :--- | :--- | :--- |
+| `E1` | **Logistics Anomaly & CAR Compliance Portal** | Collab w/ Data Engineers · Leaflet.js Haversine maps, 7 anomaly evaluators, 3-tier CAR approval & revision state machine, OpenSpout exports | [Inspect + Simulator →](https://ericdallan.github.io/#/enterprise/logistics) |
+| `E2` | **Developer Reporting & Project Timeline** | Focused module enhancement · Bi-directional Tabulator live grid synced with reports + dynamic weekly Gantt-chart Excel export | [Inspect →](https://ericdallan.github.io/#/enterprise/timeline) |
+| `E3` | **SAP Material Naming Governance** | Laravel 13 · 40-char SAP short-text validation, 5 polymorphic naming groups, multi-plant deduplication, streaming OpenSpout Excel I/O | [Inspect →](https://ericdallan.github.io/#/enterprise/sap-naming) |
+| `E4` | **Multi-Entity SOP & Internal Audit Platform** | 30 domain tables · Watermarked 10-min signed-URL PDF preview, DVAC timestamp guard, versioned CAR & 4×4 Residual Risk Matrix | [Inspect →](https://ericdallan.github.io/#/enterprise/sop-audit) |
+| `E5` | **Omnichannel Support & IMAP Automation** | Automated dynamic-interval IMAP ingestion, reply threading, spam filtering, frontend ticket fixes & Help Topic KPI dashboard | [Inspect →](https://ericdallan.github.io/#/enterprise/ticketing) |
 
-[![Demo Accounting](https://img.shields.io/badge/▶%20Try%20Demo-demo.inniakundigi.co.id-DA291C?style=for-the-badge)](https://demo.inniakundigi.co.id)
+---
 
-</div>
+### Commercial Products — Try Live Demos
 
-**🔥 Fitur Unggulan**
+Built end-to-end at **PT. Integrasindo Multi Kreasi** (`inni Akun Digi` & `inni POS` suite):
 
-| Fitur | Deskripsi |
-|-------|-----------|
-| 🔥 Manajemen Voucher | Buat, edit, dan lacak voucher transaksi (pembelian, penjualan, transfer) dengan validasi otomatis |
-| 🔥 Neraca Keuangan | Gambaran arus kas dan posisi keuangan bisnis secara real-time |
-| 🔥 Dashboard | Visualisasi data real-time — laba, penjualan, dan komposisi stok |
-| 📊 Bagan Akun | Struktur akun keuangan yang jelas untuk aset, liabilitas, dan ekuitas |
-| 📒 Buku Besar Umum | Rekam semua transaksi keuangan secara terperinci |
-| 💰 Piutang & Hutang | Kelola tagihan pelanggan dan kewajiban ke pemasok secara real-time |
-| 📦 Stock & Produksi | Lacak inventaris, stok masuk/keluar, dan proses produksi |
-| 📈 Laba Rugi & Neraca Saldo | Analisis kinerja bisnis dan keseimbangan keuangan |
-| 📤 Import & Export | Import via Excel/CSV, ekspor laporan ke PDF atau Excel |
+| Product | What It Does | Core Highlights | Live Link |
+| :--- | :--- | :--- | :--- |
+| **inni Akun Digi** | Full double-entry business accounting platform | Vouchers, Chart of Accounts, General Ledger, Balance Sheet, P&L, AR/AP, WAC Inventory & Production, Excel/PDF I/O | [▶ Try Demo](https://demo.inniakundigi.co.id) |
+| **inni POS** | Multi-warehouse retail & cashier POS | Barcode (`CODE128`/`EAN`/`QR`), QRIS/E-Wallet/Card/Cash, auto stock deduction, sales returns, shift & cash-flow reports | [▶ Try Demo](https://demo-pos.inniakundigi.co.id) |
+| **Integrated Suite** | Unified POS ↔ Accounting ecosystem | Real-time POS → double-entry sync (pessimistic DB locking), DB backup/restore, licensing, offline desktop installer | [Visit Product Site](https://inniakundigi.co.id) |
+
+> Curious about the backend architecture? Inspect all **5 Commercial Case Studies** (including an interactive **POS Sync Pessimistic Lock Simulator**) at **[ericdallan.github.io/#/commercial/sync](https://ericdallan.github.io/#/commercial/sync)**.
+
+---
+
+### System Analysis & Interactive Extras
+
+- **System Analyst Blueprints (UML, ERD, Figma):** [View on Portfolio](https://ericdallan.github.io/#/analyst) · [Open Google Drive Archive](https://drive.google.com/drive/folders/1x9OoRcKJd_ROL3LBcFxqNqrdwLxVhBLb)
+- **Interactive Portfolio Extras:** 1-click ATS **Print / PDF CV**, `Ctrl+K` Command Palette, bilingual `EN`/`ID` + Dark/Light theme, and a built-in [Developer Arcade](https://ericdallan.github.io/#/arcade) (`Ops Dispatch`, `SAP 40-Char`, `Audit Catch`, `Pixel RPG`, `Bug Hopper`, `Snake`).
 
 ---
 
 <div align="center">
 
-### 🛒 inni POS — Point of Sale App
-> Sistem kasir modern yang cepat, akurat, dan mudah digunakan
-
-[![Demo POS](https://img.shields.io/badge/▶%20Try%20Demo-demo--pos.inniakundigi.co.id-1a1a1a?style=for-the-badge)](https://demo-pos.inniakundigi.co.id)
-
-</div>
-
-**🔥 Fitur Unggulan**
-
-| Fitur | Deskripsi |
-|-------|-----------|
-| 🔥 Transaksi Kasir | Proses penjualan cepat — input manual atau scan barcode, diskon, PPN, struk otomatis |
-| 🔥 Multi Metode Pembayaran | Tunai, QRIS, Transfer Bank, Kartu Debit/Kredit, E-Wallet |
-| 🔥 Laporan Penjualan | Top produk, breakdown pelanggan, tren penjualan harian–tahunan |
-| 🏷️ Scan Barcode | Support CODE128, EAN-13, EAN-8, QRCODE + generate & cetak label massal |
-| 🏭 Stok & Multi-Gudang | Pantau stok real-time per gudang, otomatis berkurang saat transaksi |
-| 👥 Data Pelanggan | Riwayat pembelian lengkap per pelanggan |
-| 🔄 Retur Penjualan | Kelola retur dari POS & Sales Order, stok otomatis diperbarui |
-| 💸 Laporan Arus Kas | Semua transaksi POS masuk otomatis ke cash flow harian/bulanan/tahunan |
-| 🚚 Manajemen Supplier | Data supplier terintegrasi dengan Purchase Order |
-
----
-
-<div align="center">
-
-### ⭐ Full Version — Accounting + POS Terintegrasi
-
-> Dapatkan keduanya dalam satu ekosistem bisnis yang terhubung penuh
-
-</div>
-
-| Fitur Eksklusif Full Version | |
-|---|---|
-| 🔗 Integrasi Accounting ↔ POS | Transaksi POS otomatis masuk ke jurnal akuntansi |
-| 🗄️ Backup & Restore Database | Backup dan restore data kapan saja dengan mudah |
-
----
-
-### 🔗 Connect
-
+[![Portfolio](https://img.shields.io/badge/Portfolio-10B981?style=flat-square&logo=googlechrome&logoColor=white)](https://ericdallan.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ericdallan)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subagja-eric-dallan-5723811b9/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:inni.eric@email.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ericsubagja66@gmail.com)
 
----
+</div>
