@@ -28,11 +28,12 @@
 
 ### Live Demos & Featured Projects
 
-> Try live deployments directly — or inspect all **6 Architecture Case Studies** at **[ericdallan.github.io/#/commercial](https://ericdallan.github.io/#/commercial)**.
+> Try live deployments directly — or inspect all **7 Architecture Case Studies** at **[ericdallan.github.io/#/commercial](https://ericdallan.github.io/#/commercial)**.
 
 | Project | What It Does | Stack & Highlights | Live / Case Study |
 | :--- | :--- | :--- | :--- |
-| **SIBKAT Cianjur** *(Independent Demo)* | Public GIS asset inventory & map portal prototype *(dummy data — independent demo, not an official/active Pemda system)* | Laravel 12, React 19, Inertia v2, TypeScript, Tailwind v4, shadcn/ui, Leaflet.js, QR asset verification, RBAC | [▶ Live Demo](https://bkad-cianjur.vercel.app/) · [Case Study `06`](https://ericdallan.github.io/#/commercial/sibkat-cianjur) |
+| **Footballnesia** | Global football stats, match formations & admin portal *(5 leagues · 96 clubs · 3,055 players · 1,077 fixtures)* | Laravel 12, Inertia v2, React 19, TypeScript, shadcn/ui, visual Starting XI pitch, club formation history, Statistics Hub, Vercel PHP | [▶ Live Demo](https://football-stats-cdhs.vercel.app/) · [Case Study `07`](https://ericdallan.github.io/#/commercial/footballnesia) |
+| **SIBKAT Cianjur** *(Independent Demo)* | Public GIS asset inventory & map portal prototype *(dummy data — independent demo, not an official/active Pemda system)* | Laravel 13, React 19, Inertia v2, TypeScript, Tailwind v4, shadcn/ui, Leaflet.js, QR asset verification, RBAC | [▶ Live Demo](https://bkad-cianjur.vercel.app/) · [Case Study `06`](https://ericdallan.github.io/#/commercial/sibkat-cianjur) |
 | **inni Akun Digi** | Full double-entry business accounting platform | Vouchers, Chart of Accounts, General Ledger, Balance Sheet, P&L, AR/AP, WAC Inventory & Production, Excel/PDF I/O | [▶ Live Demo](https://demo.inniakundigi.co.id) |
 | **inni POS** | Multi-warehouse retail & cashier POS | Barcode (`CODE128`/`EAN`/`QR`), QRIS/E-Wallet/Card/Cash, auto stock deduction, sales returns, cash-flow reports | [▶ Live Demo](https://demo-pos.inniakundigi.co.id) |
 | **Integrated Suite** | Unified POS ↔ Accounting ecosystem | Real-time POS → double-entry sync (pessimistic DB locking), DB backup/restore, licensing, offline desktop installer | [Product Site](https://inniakundigi.co.id) · [Sync Simulator `01`](https://ericdallan.github.io/#/commercial/sync) |
